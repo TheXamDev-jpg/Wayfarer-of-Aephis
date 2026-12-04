@@ -11,6 +11,8 @@ GameObject:
   - component: {fileID: 8763582972839091561}
   - component: {fileID: 7990282303359045192}
   - component: {fileID: 1813527559735797529}
+  - component: {fileID: 2256080765908450757}
+  - component: {fileID: 5475108907289653298}
   m_Layer: 0
   m_Name: Art
   m_TagString: Untagged
@@ -27,8 +29,8 @@ Transform:
   m_GameObject: {fileID: 6958404266760216197}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_LocalPosition: {x: 0, y: -0.8, z: -0.8}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7824564899681965797}
@@ -104,7 +106,44 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f9817859cc541ae46b3adf46f9813bc7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Billboard
+  lockVerticalRotation: 1
   _followCamera: {fileID: 0}
+--- !u!114 &2256080765908450757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6958404266760216197}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 223b7572a668efb43b5e1faadd754914, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSpriteFlip
+  _movement: {fileID: 8076223168108961745}
+  _spriteRenderer: {fileID: 7990282303359045192}
+--- !u!95 &5475108907289653298
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6958404266760216197}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: c3b63ac7480055f4f8c1130ad593ab1b, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &8808367621237180314
 GameObject:
   m_ObjectHideFlags: 0
@@ -117,6 +156,7 @@ GameObject:
   - component: {fileID: 7447232030561650426}
   - component: {fileID: 1163828301038026359}
   - component: {fileID: 8076223168108961745}
+  - component: {fileID: 3746003515047885980}
   m_Layer: 0
   m_Name: PlayerCharacter
   m_TagString: Untagged
@@ -186,7 +226,7 @@ Rigidbody:
   m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 1
-  m_Constraints: 0
+  m_Constraints: 112
   m_CollisionDetection: 1
 --- !u!114 &8076223168108961745
 MonoBehaviour:
@@ -202,3 +242,23 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   _input: {fileID: 0}
   _moveSpeed: 2
+  _lockToFourDirections: 0
+  _axisSwitchBias: 1.2
+  _deadZone: 20
+  _attackAction: {fileID: 0}
+  anim: {fileID: 5475108907289653298}
+  player_Combat: {fileID: 0}
+--- !u!114 &3746003515047885980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8808367621237180314}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e907dd2c50ee4c428371348c5fcb328, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player_Combat
+  anim: {fileID: 5475108907289653298}
+  _attackDuration: 0.4
