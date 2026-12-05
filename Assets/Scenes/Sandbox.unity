@@ -419,30 +419,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &309833221 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6958404266760216197, guid: 9f313d5875d7bdb48b7a2319df7dd941, type: 3}
-  m_PrefabInstance: {fileID: 7244140795293576904}
-  m_PrefabAsset: {fileID: 0}
---- !u!212 &309833224 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 7990282303359045192, guid: 9f313d5875d7bdb48b7a2319df7dd941, type: 3}
-  m_PrefabInstance: {fileID: 7244140795293576904}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &309833225
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 309833221}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 223b7572a668efb43b5e1faadd754914, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerSpriteFlip
-  _movement: {fileID: 1739472958}
-  _spriteRenderer: {fileID: 309833224}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -918,17 +894,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7824564899681965797, guid: 9f313d5875d7bdb48b7a2319df7dd941, type: 3}
   m_PrefabInstance: {fileID: 7244140795293576904}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1739472958 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8076223168108961745, guid: 9f313d5875d7bdb48b7a2319df7dd941, type: 3}
-  m_PrefabInstance: {fileID: 7244140795293576904}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dd8e21a5bd0894544bad46173539e1f1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
 --- !u!114 &1739472962 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3746003515047885980, guid: 9f313d5875d7bdb48b7a2319df7dd941, type: 3}
@@ -1264,10 +1229,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6958404266760216197, guid: 9f313d5875d7bdb48b7a2319df7dd941, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 309833225}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9f313d5875d7bdb48b7a2319df7dd941, type: 3}
 --- !u!95 &7244140795293576905 stripped
 Animator:
@@ -1286,6 +1248,10 @@ PrefabInstance:
       propertyPath: m_ControlPath
       value: <Keyboard>/space
       objectReference: {fileID: 0}
+    - target: {fileID: 1927868225329407198, guid: 19a2860c5c1dfff47af01fa751ca00c2, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3311222494508940917, guid: 19a2860c5c1dfff47af01fa751ca00c2, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -1293,6 +1259,26 @@ PrefabInstance:
     - target: {fileID: 3311222494508940917, guid: 19a2860c5c1dfff47af01fa751ca00c2, type: 3}
       propertyPath: m_Material
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3866398730229743065, guid: 19a2860c5c1dfff47af01fa751ca00c2, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3866398730229743065, guid: 19a2860c5c1dfff47af01fa751ca00c2, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3866398730229743065, guid: 19a2860c5c1dfff47af01fa751ca00c2, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3866398730229743065, guid: 19a2860c5c1dfff47af01fa751ca00c2, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -300
+      objectReference: {fileID: 0}
+    - target: {fileID: 3866398730229743065, guid: 19a2860c5c1dfff47af01fa751ca00c2, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 200
       objectReference: {fileID: 0}
     - target: {fileID: 4509023265682037343, guid: 19a2860c5c1dfff47af01fa751ca00c2, type: 3}
       propertyPath: m_LocalPosition.x
