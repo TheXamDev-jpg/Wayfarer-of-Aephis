@@ -3,7 +3,8 @@
     <ui:VisualElement name="Container" style="flex-grow: 1; background-color: rgb(0, 0, 0);">
         <ui:Label text="Wayfarer of Aephis" name="Header" class="header" style="color: rgb(165, 41, 183);"/>
         <ui:Button text="Start" name="StartGameButton" class="button"/>
+        <ui:Label text="Ship Components Collected: 0" name="SaveInfo" class="saveInfo"/>
         <ui:Button text="Reset Save" name="ResetSave" class="button"/>
-        <ui:Button text="Quit" name="Quit" class="button"/>
+        <ui:Button text="Quit" name="Quit" class="button" style="margin-top: 200px;"/>
     </ui:VisualElement>
 </ui:UXML>

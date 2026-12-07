@@ -35668,7 +35668,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &812544816
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35693,6 +35693,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 952501592dbe68e49b66ba7365150f28, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameStateController
+  <PlayerUnitPrefab>k__BackingField: {fileID: 0}
+  <PlayerUnitSpawnLocation>k__BackingField: {fileID: 0}
+  <UnitSpawner>k__BackingField: {fileID: 0}
 --- !u!4 &812544818
 Transform:
   m_ObjectHideFlags: 0
