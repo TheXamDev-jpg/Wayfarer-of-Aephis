@@ -2,15 +2,12 @@ using UnityEngine;
 
 public class GameStateController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [field: SerializeField]
+    public Unit PlayerUnitPrefab { get; private set; }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    [field: SerializeField]
+    public Transform PlayerUnitSpawnLocation { get; private set; }
+
+    [field: SerializeField]
+    public UnitSpawner UnitSpawner { get; private set; }
 }
